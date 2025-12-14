@@ -1,0 +1,9 @@
+[package]
+name = "control-room"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cpal = "0.16.0"
+fft-convolver = "0.3.0"
+ringbuf = "0.4.8"
